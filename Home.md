@@ -2,5 +2,5 @@ Welcome to the Spacialist wiki!
 
 * [User manual](userManual)
   * [Installation](installation)
-  * **The Data-Model-Editor**
+  * [Data-Model-Editor](dataModelEditor)
 * [Developer manual](developerManual)
