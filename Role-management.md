@@ -1,5 +1,3 @@
-# Role Management
-
 The `Role Management` allows you to connect specific predefined permissions or restrictions to individual user roles. One or more of these roles can be given to individual users as described in the `User Management`.
 
 
