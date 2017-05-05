@@ -1,5 +1,3 @@
-# User Management
-
 * You will reach the `User Management` by clicking on the 'Settings' menu on the top right corner.
 
 [[https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/spacialist/screenshots/userManagement_01.png]]
