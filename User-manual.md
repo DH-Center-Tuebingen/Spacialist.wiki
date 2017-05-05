@@ -12,9 +12,9 @@ see [Installation guide](https://github.com/eScienceCenter/Spacialist/blob/maste
 
 The User Management within Spacialist is based on the idea that `Users` can be assigned multiple `Roles`. `Roles` consisting of multiple `Permissions`. `Permissions` regulate what informations can be accessed or edited as well as if new data can be added or existing ones deleted. Every right to perform an activities is controlled through a `Permissions`, which are grouped into `Roles` and these, in turn, can be assigned to the actual `Users`. For more detailed instructions see:
 
-* [User Management](userManagement)
-* [Role Management](roleManagement)
+* [User Management](User-management)
+* [Role Management](Role-management)
 
 ### Datamodel
 
-* [Data-Model-Editor](dataModelEditor)
+* [Data-Model-Editor](Data-Model-Editor)
