@@ -1,5 +1,3 @@
-# Data-Model-Editor
-
 The Data-Model-Editor allows you to create new or edit existing form sheets of contexts and finds (representations of your individual research subjects) and connect them to specific attributes (properties that you are actually recording). 
 
 * You will reach the `Data-Model-Editor` by clicking on the 'Settings' menu on the top right corner. The interface of the Data-Model-Editor consists of three columns:
