@@ -16,7 +16,7 @@ The Data-Model-Editor allows you to create new or edit existing form sheets of c
 * Now you can select the data type of your attribute (t. ex. number, text, date, ...).
 * If you choose the drop down list, the box will ask you for the parent-concept from which the possible selection is drawn. Please make sure that all concepts, which should appear as selection, are grouped under one common parent-concept (t. ex. "architectural units" with children such as "roof", "door", "room",...).
 
-[[https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/spacialist/screencasts/dataModel_AddAttribute.gif]]
+[[https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/spacialist/screencasts/dataModel_CreateAttribute.gif]]
 
 * hit  `CREATE`. 
 * now the new attribute appears in the list on the left and can be used in the form sheets.
@@ -36,9 +36,6 @@ The Data-Model-Editor allows you to create new or edit existing form sheets of c
 
 * Select the new Concept-Type (or an existing one) from the list in the center. You can add attributes by clicking the `+ ADD ATTRIBUTE TO XY` on the right side (if some attributes are already connected to the Concept-Type the button will appear beolw them).
 * now choose one attribute from the drop down list. The data type of the attribute is given below the name. Please note that the attribute and its data type must be created in advance (see //Creating attributes//).
-
-[[https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/spacialist/screenshots/dataModel_03.png]]
-
 * When hovering over an attribute, additional buttons will appear left to the attribute name. The trash can icon enables you to delete the attribut from you form sheets while the up and down arrow icons allow you to change the position on this specific attribute within the form sheet.
 
-[[https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/spacialist/screenshots/dataModel_04.png]]
+[[https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/spacialist/screencasts/dataModel_AddAttribute.gif]]
