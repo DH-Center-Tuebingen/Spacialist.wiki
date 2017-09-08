@@ -16,7 +16,7 @@ The Data-Model-Editor allows you to create new or edit existing form sheets of c
 * Now you can select the data type of your attribute (t. ex. number, text, date, ...).
 * If you choose the drop down list, the box will ask you for the parent-concept from which the possible selection is drawn. Please make sure that all concepts, which should appear as selection, are grouped under one common parent-concept (t. ex. "architectural units" with children such as "roof", "door", "room",...).
 
-[[https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/spacialist/screenshots/dataModel_05.png]
+[[https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/spacialist/screenshots/dataModel_05.png]]
 
 * hit  `CREATE`. 
 * now the new attribute appears in the list on the left and can be used in the form sheets.
