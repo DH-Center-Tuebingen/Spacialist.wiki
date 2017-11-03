@@ -1,5 +1,3 @@
-# Release strategy
-
 The implemented release strategy fits a GitHub centered workflow. It’s cornerstones are:
 
 - Releases should be in any case provide a stable version with no obvious bugs.
