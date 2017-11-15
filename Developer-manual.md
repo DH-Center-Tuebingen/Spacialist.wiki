@@ -1,5 +1,5 @@
-## Installing Spacialist
+## Instructions
 
-* [Installing](https://github.com/eScienceCenter/Spacialist/blob/master/INSTALL.md)
-* [Contributing](https://github.com/eScienceCenter/Spacialist/blob/master/CONTRIBUTING.md)
-  * [Release strategy](Release-strategy)
+* [Installing Spacialist](https://github.com/eScienceCenter/Spacialist/blob/master/INSTALL.md)
+* [Contributing Issues and Translations](https://github.com/eScienceCenter/Spacialist/blob/master/CONTRIBUTING.md)
+* [Spacialist Release Strategy](Release-strategy)
