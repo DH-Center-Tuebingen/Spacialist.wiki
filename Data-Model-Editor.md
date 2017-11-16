@@ -39,3 +39,9 @@ The Data-Model-Editor allows you to create new or edit existing form sheets of c
 * When hovering over an attribute, additional buttons will appear left to the attribute name. The trash can icon enables you to delete the attribut from you form sheets while the up and down arrow icons allow you to change the position on this specific attribute within the form sheet.
 
 [[https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/spacialist/screencasts/dataModel_AddAttribute.gif]]
+
+## Create Tables
+
+[[https://raw.githubusercontent.com/eScienceCenter/eScienceCenter.github.io/master/assets/spacialist/screencasts/dataModel_CreateTable.gif]]
+
+[[https://raw.githubusercontent.com/eScienceCenter/eScienceCenter.github.io/master/assets/spacialist/screenshots/dataModel_Table.png]]
