@@ -8,7 +8,7 @@ see [Installation guide](https://github.com/eScienceCenter/Spacialist/blob/maste
 
 ### Permissions, Roles and Users
 
-* [Users and Roles](Users and Roles)
+* [Users and Roles](Users_and_Roles)
 * [User Management](User-management)
 * [Role Management](Role-management)
 
