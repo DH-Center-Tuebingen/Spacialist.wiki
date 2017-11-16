@@ -18,3 +18,4 @@ The User Management within Spacialist is based on the idea that `Users` can be a
 ### Datamodel
 
 * [Data-Model-Editor](Data-Model-Editor)
+  * [Create Tables](Data-Model-Editor_Create-Tables)
