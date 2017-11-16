@@ -6,11 +6,9 @@ see [Installation guide](https://github.com/eScienceCenter/Spacialist/blob/maste
 
 ## Settings
 
-### Permissions, Roles and Users
-
-* [Users and Roles](Overview)
-* [User Management](User-management)
-* [Role Management](Role-management)
+* [Permissions, Roles and Users](Permissions)
+  * [User Management](User-management)
+  * [Role Management](Role-management)
 
 ### Datamodel
 
