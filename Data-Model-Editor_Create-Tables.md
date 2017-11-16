@@ -6,3 +6,5 @@ Tables can be used to reproduce more complex relationships between attributes an
 > Attention: don't forget to add the last column before hitting `Create`!
 
 [[https://raw.githubusercontent.com/eScienceCenter/eScienceCenter.github.io/master/assets/spacialist/screenshots/dataModel_Table.png]]
+
+> Simple table with on column as a single drop-down and a second column for recording integer values
