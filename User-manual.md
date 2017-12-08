@@ -4,6 +4,17 @@
 
 see [Installation guide](https://github.com/eScienceCenter/Spacialist/blob/master/INSTALL.md)
 
+## Usage
+
+[[https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/spacialist/screenshots/MainView2.jpg]]
+
+The Spacialist main UI consists of three columns:
+
+1. List of all created entities within an object tree. Items can be rearranged using drag'n'drop.
+2. Object property editor that shows forms for the attributes of a selected entity. The forms can be created using the [Data Model Editor](https://github.com/eScienceCenter/Spacialist/wiki/Data-Model-Editor).
+3. Geographic Map that can be used to view, create and edit geodata.
+
+
 ## Settings
 
 * [Permissions, Roles and Users](Permissions)
