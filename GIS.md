@@ -4,3 +4,7 @@ The GIS view lets you edit and style the geodata inside you database. While the 
 
 * [Import Geodata](Geodata-Import)
 * [Export Geodata](Geodata-Export)
+
+To access further functions use a right-click to see the context menu.
+
+[[https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/spacialist/screenshots/GISViewContextMenue.png]]
