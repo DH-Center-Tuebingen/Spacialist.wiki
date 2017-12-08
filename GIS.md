@@ -1,0 +1,6 @@
+[[https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/spacialist/screenshots/GISView.png]]
+
+The GIS view lets you edit and style the geodata inside you database. While the full functionality is still in development the GIS view can be used to do the following tasks:
+
+* [Import Geodata](Geodata-Import)
+* [Export Geodata](Geodata-Export)
