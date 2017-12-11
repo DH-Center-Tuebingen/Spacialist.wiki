@@ -21,6 +21,22 @@ Example | Procedure
 
 All metadata containing columns can be blanked out, leaving you with the selected columns that contain your attribute values.
 
+The results can be visualized:
+
+* Scatter
+* Lines
+* Bars
+* Pie
+* Histogram
+* Ternary
+* Heatmap
+* Windrose
+* Radar
+
+and exported into:
+
+* CSV
+* JSON
 
 - - -
 
