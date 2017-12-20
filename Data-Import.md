@@ -1,4 +1,4 @@
-**Note**: This feature is available in v0.6 and greater.
+> **Note**: This feature will be available in v0.6 and greater.
 
 The data importer works with multiple csv-files, whereas:
 
