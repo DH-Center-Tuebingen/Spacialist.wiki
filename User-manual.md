@@ -1,5 +1,7 @@
 # User Manual
 
+> **Note**: Unless otherwise stated this user manual refers to Spacialist features available in Milestone _Ephesus_ (v0.5)
+
 ## Installation
 
 see [Installation guide](https://github.com/eScienceCenter/Spacialist/blob/master/INSTALL.md)
