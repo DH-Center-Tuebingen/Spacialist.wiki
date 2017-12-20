@@ -1,4 +1,4 @@
-> **Note**: This feature will be available in v0.6 and greater.
+> **Note**: This feature will be introduced in Release Federsee (v0.6)
 
 The data importer works with multiple csv-files, whereas:
 
