@@ -1,3 +1,5 @@
+**Note**: this feature was introduced in v0.5. It is still in development.
+
 [[https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/spacialist/screenshots/GISView.png]]
 
 The GIS view lets you edit and style the geodata inside you database. While the full functionality is still in development the GIS view can be used to do the following tasks:
