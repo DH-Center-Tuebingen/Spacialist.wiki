@@ -1,3 +1,5 @@
+> Note: this module was introduced in v0.5. While generally functional, please consider it in beta mode.
+
 Spacialist offers multiple ways for data-analysis. An integrated analysis toolbox is currently under development.
 
 The main view let's you query:
