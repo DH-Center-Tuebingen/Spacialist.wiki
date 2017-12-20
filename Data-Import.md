@@ -1,3 +1,6 @@
+**Note**: This feature is available in v0.6 and greater.
+***
+
 The data importer works with multiple csv-files, whereas:
 
 - Each context type has is represented by one csv-file
