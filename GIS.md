@@ -1,4 +1,4 @@
-**Note**: this feature was introduced in v0.5. It is still in development.
+**Note**: this feature was introduced experimentally in v0.5. It is still in development and not yet fully functional.
 
 [[https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/spacialist/screenshots/GISView.png]]
 
