@@ -8,3 +8,4 @@
     * [Data Model Editor](https://github.com/eScienceCenter/Spacialist/wiki/Data-Model-Editor)
     * [Role](https://github.com/eScienceCenter/Spacialist/wiki/Role-management) and [User management](https://github.com/eScienceCenter/Spacialist/wiki/User-management)
 * [Developer manual](https://github.com/eScienceCenter/Spacialist/wiki/Developer-manual)
+  * [Release strategy](https://github.com/eScienceCenter/Spacialist/wiki/Release-strategy)
