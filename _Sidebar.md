@@ -1,4 +1,4 @@
-https://raw.githubusercontent.com/eScienceCenter/Spacialist/master/img/logo.png
+[[https://raw.githubusercontent.com/eScienceCenter/Spacialist/master/img/logo.png]]
 
 Spacialist Project
 
