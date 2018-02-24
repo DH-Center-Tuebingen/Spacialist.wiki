@@ -14,6 +14,7 @@ The Data-Model-Editor allows you to create new or edit existing form sheets of c
 * You find the button `+ ADD ATTRIBUTE` below the existing attributes in the left colum. To create a new attribute hit this button.
 * Choose the attribute name from the range of created concepts in the project thesaurus by typing the first letters of the concept name (t. ex. "architectural units).
 * Now you can select the data type of your attribute (t. ex. number, text, date, ...).
+  * [List of available data types](Datatypes)
 * If you choose the drop down list, the box will ask you for the parent-concept from which the possible selection is drawn. Please make sure that all concepts, which should appear as selection, are grouped under one common parent-concept (t. ex. "architectural units" with children such as "roof", "door", "room",...).
 
 [[https://github.com/eScienceCenter/eScienceCenter.github.io/blob/master/assets/spacialist/screencasts/dataModel_CreateAttribute.gif]]
