@@ -1,0 +1,1 @@
+This tab bar shows activated plugins, that use a view inside this bar. As well as a reference tab with added references for the selected entity [References](references-tab).
