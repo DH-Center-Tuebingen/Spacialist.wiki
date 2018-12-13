@@ -12,6 +12,7 @@ The entries and data are organized in three columns in the Spacialist main UI  r
 1. All entities in a hierarchical tree structure [Entities](entity-column),
 2. A customized form sheet [Entity Details](entity-details),
 3. Either a map with geodata [Map](plugin-map), uploaded files [File Manager](plugin-file-manager) or given references for the selected entity [References](references)
+
 **Hint:** The size of each of the three columns can be modified in the **system settings** ([Use Case I](use-case-i))
 
 The => **header-bar** provides a global search option as well as access to additional tools, general settings and user settings.
