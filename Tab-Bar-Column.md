@@ -1,1 +1,1 @@
-This tab bar shows activated plugins, that use a view inside this bar. As well as a reference tab with added references for the selected entity [References](references-tab).
+This tab bar is not strictly connected to a specific view and can either show activated plugins, that use a view inside this bar as well as a reference tab with added references for the selected entity [References](references-tab).
