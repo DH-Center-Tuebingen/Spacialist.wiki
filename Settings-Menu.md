@@ -1,0 +1,5 @@
+- [User Management](user-management)
+- [Role Management](role-management)
+- [Data Model Editor](data-model-editor)
+- [System Settings](system-settings)
+- [Layer Editor](plugins-map-layer-editor)
