@@ -21,11 +21,13 @@ Files can be linked to entities by selecting the entity, then right clicking on 
 
 Unlinking can be done in the same way by right clicking on the file while the entity is selected or in the links tab of the [file details](File-Details) view.
 
-When an entity is selected, all linked files appears in the _linked files_ tab.
+When an entity is selected, all linked files appears in this tab.
 
 #### Unlinked files
+As the name suggests, only files that are not linked to **any** entity, are displayed in this tab.
 
 #### All files
+In this tab all of your files (all linked and unlinked) are displayed.
 
 #### Upload files
 To upload files click on the _Upload files_ tab in the files tab on the right and click or drop the files on the drop zone.
