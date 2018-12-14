@@ -1,7 +1,7 @@
 The GIS plugin consists of three parts and some additional settings in the [system settings](System-Settings) menu.
 
 #### GIS Tool
-While the creation and modification of geo-data can be made in the [Interactive Map](#interactive-map) view, the GIS tool (within the [additional tools](Additional-Tools) provides the import and export of geo-data as well as basic visualization tools.
+While the creation and modification of geo-data can be made in the [Interactive Map](#interactive-map) view, the GIS tool (within the [additional tools](tools) provides the import and export of geo-data as well as basic visualization tools.
 
 #### Import of geo-data
 Spacialist supports the Import of the following file formats:
