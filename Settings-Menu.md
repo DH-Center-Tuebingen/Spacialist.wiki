@@ -2,4 +2,3 @@
 - [Role Management](role-management-federsee)
 - [Data Model Editor](data-model-editor-federsee)
 - [System Settings](system-settings)
-- [Layer Editor](plugins-map-layer-editor)
