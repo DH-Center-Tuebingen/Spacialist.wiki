@@ -2,7 +2,7 @@ The file manager is injected into the [tab bar](Tab-Bar-Column) and supports [up
   - Images
   -  Audio and video
   - PDFs
-  - 3D (collada dae, obj (+mtl) and gltf)
+  - 3D (collada `.dae`, `.obj` (+ `.mtl`) and `.gltf`)
   - XML/HTML
   - DICOM (Medical Image Data)
   - Archive files (supports single file download)
