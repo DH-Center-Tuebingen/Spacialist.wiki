@@ -17,4 +17,4 @@ The entries and data are organized in three columns in the Spacialist main UI  r
 
 The => **header-bar** provides a global search option as well as access to additional tools, general settings and user settings.
 - The [global search](global-search) on the left provides an universal search throughout all data including entities, geodata, files and literature.
--  The help, [additional tools](tools), [general settings](Settings-Menu) and [user settings](user-settings) can be accessed via the dropdown menus on the right side.
+-  The help, [additional tools](tools), [general settings](Settings-Menu) and [user settings](user-menu) can be accessed via the dropdown menus on the right side.
