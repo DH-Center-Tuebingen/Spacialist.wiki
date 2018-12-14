@@ -1,6 +1,6 @@
 # User Manual
 
-> **Note**: Unless otherwise stated this user manual refers to Spacialist features available in Milestone _Ephesus_ (v0.6)
+> **Note**: Unless otherwise stated this user manual refers to Spacialist features available in Milestone _Federsee_ (v0.6)
 
 ## Installation
 
