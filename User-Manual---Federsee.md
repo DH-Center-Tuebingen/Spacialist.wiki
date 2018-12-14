@@ -13,7 +13,7 @@ The entries and data are organized in three columns in the Spacialist main UI  r
 2. A customized form sheet [Entity Details](Entity-Details-Column),
 3. A tab bar with additional functionality [Tab Bar](Tab-Bar-Column).
 
-**Hint:** The size of each of the three columns can be modified in the **system settings** ([Use Case I](use-case-i))
+**Hint:** The size of each of the three columns can be modified in the [System Settings](System-Settings)
 
 The => **header-bar** provides a global search option as well as access to additional tools, general settings and user settings.
 - The [global search](global-search) on the left provides an universal search throughout all data including entities, geodata, files and literature.
