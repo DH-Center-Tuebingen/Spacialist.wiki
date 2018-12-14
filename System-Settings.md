@@ -1,4 +1,6 @@
-Spacialist allows changing some of the default settings to the needs of the users. Admins can also decide whether settings should be overwritable by users (e.g. language by default)  or not (e.g. loaded plugins and project name by default).
+This menu is part of the [Settings Menu](Settings-Menu) and is accessed via the menu in the upper right corner of the UI. Here users (Admins) can change some of the default settings to the needs of the users. Admins can also decide whether settings should be overwritable by users (e.g. language by default)  or not (e.g. loaded plugins and project name by default).
+
+Overwritable settings can be changed by all users for their session in the [user menu](user-menu). If a user does not overwrite a setting, the one from the system settings is used.
 
 #### Language
 The language can be set to any [ISO 639-1 Code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) you want. But: If this language is not supported by Spacialist, it defaults to english. If you want to help translating Spacialist to another language, checkout `resources/js/i18n`.
