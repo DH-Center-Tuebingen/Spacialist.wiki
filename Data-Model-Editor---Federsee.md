@@ -66,3 +66,5 @@ It is also possible to create dependencies between two attributes so that one at
 Attribute _State_ should only appear if attribute _Country_ is _USA_.
 - If the entity type should have possible sub-entities, add their entity-type to “allowed sub-entities” box above the attributes.
 - The creation and editing of new attributes (create only), entity types and corresponding form sheets are possible any time.
+
+> **Hint**: The creation of new attributes and creation and editing of entity types and corresponding form sheets is possible at any time.
