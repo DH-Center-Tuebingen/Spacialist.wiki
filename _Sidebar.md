@@ -1,8 +1,6 @@
-# Spacialist Wiki
+### [Home](https://github.com/eScienceCenter/Spacialist/wiki)
 
-**[Home](https://github.com/eScienceCenter/Spacialist/wiki)**
-
-**[User manual - Federsee](https://github.com/eScienceCenter/Spacialist/wiki/User-Manual---Federsee)**
+### [User manual - Federsee](https://github.com/eScienceCenter/Spacialist/wiki/User-Manual---Federsee)
 * [Tools](https://github.com/eScienceCenter/Spacialist/wiki/tools)
   * [Literature](https://github.com/eScienceCenter/Spacialist/wiki/Literature)
 * [Settings](https://github.com/eScienceCenter/Spacialist/wiki/Settings-Menu)
@@ -17,5 +15,5 @@
   * [Tab Bar](https://github.com/eScienceCenter/Spacialist/wiki/Tab-Bar-Column)
 * Misc
 
-**[Developer Manual](https://github.com/eScienceCenter/Spacialist/wiki/Developer-Manual)**
+### [Developer Manual](https://github.com/eScienceCenter/Spacialist/wiki/Developer-Manual)
 * [Release Strategy](https://github.com/eScienceCenter/Spacialist/wiki/Release-Strategy)
