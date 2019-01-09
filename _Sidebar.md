@@ -15,5 +15,5 @@
     * [Entity Detail](https://github.com/eScienceCenter/Spacialist/wiki/Entity-Details-Column)
     * [Tab Bar](https://github.com/eScienceCenter/Spacialist/wiki/Tab-Bar-Column)
   * Misc
-* [Developer manual](https://github.com/eScienceCenter/Spacialist/wiki/Developer-manual)
-  * [Release strategy](https://github.com/eScienceCenter/Spacialist/wiki/Release-strategy)
+* [Developer Manual](https://github.com/eScienceCenter/Spacialist/wiki/Developer-Manual)
+  * [Release Strategy](https://github.com/eScienceCenter/Spacialist/wiki/Release-Strategy)
