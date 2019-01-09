@@ -1,6 +1,4 @@
-[[https://raw.githubusercontent.com/eScienceCenter/Spacialist/master/public/img/logo.png]]
-
-# Spacialist Project
+# Spacialist Wiki
 
 * [Home](https://github.com/eScienceCenter/Spacialist/wiki)
 * [User manual - Federsee](https://github.com/eScienceCenter/Spacialist/wiki/User-Manual---Federsee)
