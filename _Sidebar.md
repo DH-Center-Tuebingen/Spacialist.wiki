@@ -1,9 +1,9 @@
 ### [Home](https://github.com/eScienceCenter/Spacialist/wiki)
 
-### [User manual - Federsee](https://github.com/eScienceCenter/Spacialist/wiki/User-Manual)
+### [User manual](https://github.com/eScienceCenter/Spacialist/wiki/User-Manual)
 * [Tools](https://github.com/eScienceCenter/Spacialist/wiki/tools)
   * [Literature](https://github.com/eScienceCenter/Spacialist/wiki/Literature)
-  * [GIS](GIS-Federsee)
+  * [GIS](GIS)
   * [Data Analysis](https://github.com/eScienceCenter/SpacialistDataAnalyzer/wiki/User-Manual)
   * [ThesauRex](https://github.com/eScienceCenter/ThesauRex/wiki/User-Manual)
 * [Settings](https://github.com/eScienceCenter/Spacialist/wiki/Settings-Menu)
