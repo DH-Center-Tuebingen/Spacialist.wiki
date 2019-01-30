@@ -1,4 +1,4 @@
 - [User Management](user-management-federsee)
 - [Role Management](role-management-federsee)
-- [Data Model Editor](data-model-editor-federsee)
+- [Data Model Editor](data-model-editor)
 - [System Settings](system-settings)
