@@ -5,6 +5,7 @@ The implemented release strategy fits a GitHub centered workflow. It’s corners
 - Concerning the numbering schema of releases and bugfix-releases:
   - vz.x is a feature-release
   - vz.2.y is a bugfix-release within the second feature-release
+- After each new release (both feature and bugfix) a new branch for the next bugfix-release is created (vz.x => vz.x.1 or vz.x.y => vz.x.(y+1)) which operates as base branch for any further changes in this release. All dependency updates are done in this branch to ensure all dependencies are up-to-date before a new release.
 - Supported projects are always on a release using `git fetch && git checkout tags/v0.x.y-...`
 
 ## How To Pull Request (PR)
