@@ -20,3 +20,7 @@ The data importer works with multiple csv-files, whereas:
 | string-sc | shortlist, gets converted to single dropdown-list |
 | integer   | integer numbers                          |
 | double    | decimal numbers                          |
+
+## Caveats
+
+When the import fails. Make sure to check the 'upload_max_filesize' and 'post_max_size' in the php.ini.
