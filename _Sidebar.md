@@ -2,9 +2,10 @@
 
 ### [User manual](https://github.com/eScienceCenter/Spacialist/wiki/User-Manual)
 * [Tools](https://github.com/eScienceCenter/Spacialist/wiki/tools)
-  * [Literature](https://github.com/eScienceCenter/Spacialist/wiki/Literature)
-  * [GIS](GIS)
   * [Data Analysis](https://github.com/eScienceCenter/SpacialistDataAnalyzer/wiki/User-Manual)
+  * [Data Imorter](https://github.com/DH-Center-Tuebingen/Spacialist/wiki/Importer)
+  * [GIS](GIS)
+  * [Literature](https://github.com/eScienceCenter/Spacialist/wiki/Literature)
   * [ThesauRex](https://github.com/eScienceCenter/ThesauRex/wiki/User-Manual)
 * [Settings](https://github.com/eScienceCenter/Spacialist/wiki/Settings-Menu)
   * [User Management](https://github.com/eScienceCenter/Spacialist/wiki/user-management)
