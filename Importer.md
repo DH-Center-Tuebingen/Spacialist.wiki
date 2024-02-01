@@ -3,6 +3,7 @@ The importer is used to batch create entities using a `.csv` file. This page des
 ## Attribute Type Formats
 
 * <a href="#bool">Boolean</a>
+* <a href="#date">Date</a>
 * <a href="#dim">Dimensions</a>
 * <a href="#dropdown">Dropdown (Single)</a>
 * <a href="#dropdown_m">Dropdown (Multiple)</a>
@@ -29,8 +30,6 @@ The importer is used to batch create entities using a `.csv` file. This page des
 + [... ⟳] - Stands for an expression that can be repeated indefinetly
 
 
-
-
 <h3 id="bool">Boolean</h3>
 
 **FORMAT:** `TEXT`
@@ -39,6 +38,13 @@ The importer is used to batch create entities using a `.csv` file. This page des
 |-|-|
 | TEXT | Represents _true_ if the text is either 'true' or 't' or it can be parsed to an integer `i; i > 0` else it's _false_  |
 
+<h3 id="date">Date</h3>
+
+**FORMAT:** `DATE`
+
+| name | description |
+|-|-|
+| DATE | ? |
 
 <h3 id="dim">Dimensions</h3>
 
