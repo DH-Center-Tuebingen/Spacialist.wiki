@@ -7,7 +7,7 @@ The importer is used to batch create entities using a `.csv` file. This page des
 
 **FORMAT**
 
-`(_START_|_END_|_CONCEPT_)`
+`(START|END|CONCEPT)`
 
 | name | description |
 |-|-|
