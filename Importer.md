@@ -23,7 +23,7 @@ The importer is used to batch create entities using a `.csv` file. This page des
 * <a href="#userlist">User List</a>
 
 
-### Symboligy
+### Symbolism
 + ... - is a placeholder for various content
 + \[...\] - Stand for optional syntax, the squared brackets should be ignored
 + [... ⟳] - Stands for an expression that can be repeated indefinetly
