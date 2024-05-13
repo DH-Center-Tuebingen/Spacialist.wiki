@@ -3,7 +3,7 @@
 ### [User manual](https://github.com/eScienceCenter/Spacialist/wiki/User-Manual)
 * [Tools](https://github.com/eScienceCenter/Spacialist/wiki/tools)
   * [Data Analysis](https://github.com/eScienceCenter/SpacialistDataAnalyzer/wiki/User-Manual)
-  * [Data Imorter](https://github.com/DH-Center-Tuebingen/Spacialist/wiki/Importer)
+  * [Data Importer](https://github.com/DH-Center-Tuebingen/Spacialist/wiki/Importer)
   * [GIS](GIS)
   * [Literature](https://github.com/eScienceCenter/Spacialist/wiki/Literature)
   * [ThesauRex](https://github.com/eScienceCenter/ThesauRex/wiki/User-Manual)
