@@ -1,5 +1,9 @@
 The importer is used to batch create entities using a `.csv` file. This page describes the setup of said file.
 
+## Parent Path
+
+You must specify the path of the entity in the entity tree divided with `\\`
+
 ## Attribute Type Formats
 
 * <a href="#bool">Boolean</a>
